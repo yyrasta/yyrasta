@@ -1,118 +1,51 @@
 <!--
-  yyrasta · profile README
-  Midnight / lavender · Python / shell / Linux
+  yyrasta / profile README
+  Visual identity: midnight terminal · lavender · soft green
 -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/yyrasta/yyrasta/main/assets/profile-header.svg" width="100%" alt="yyrasta — Python, shell and Linux">
 
-  <br>
+<img src="https://raw.githubusercontent.com/yyrasta/yyrasta/main/assets/profile-header.svg" width="100%" alt="yyrasta — Python, shell and Linux" />
 
-  <p>
-    <i>Learning by exploring. Understanding by building.</i>
-  </p>
+<img src="https://raw.githubusercontent.com/yyrasta/yyrasta/main/assets/signal-divider.svg" width="100%" alt="" />
 
-  <p>
-    <img src="https://img.shields.io/badge/Python-181624?style=flat-square&logo=python&logoColor=B6AAFF" alt="Python">
-    <img src="https://img.shields.io/badge/Shell-181624?style=flat-square&logo=gnubash&logoColor=B6AAFF" alt="Shell">
-    <img src="https://img.shields.io/badge/Linux-181624?style=flat-square&logo=linux&logoColor=B6AAFF" alt="Linux">
-  </p>
-</div>
+<img src="https://raw.githubusercontent.com/yyrasta/yyrasta/main/assets/about-panel.svg" width="100%" alt="About yyrasta: learning through Python, shell and Linux experiments" />
 
----
+<img src="https://raw.githubusercontent.com/yyrasta/yyrasta/main/assets/signal-divider.svg" width="100%" alt="" />
 
-## 01 — A little about me
+<img src="https://raw.githubusercontent.com/yyrasta/yyrasta/main/assets/workstation-panel.svg" width="100%" alt="Workstation: Python, shell, VS Code, PyCharm, Fedora and openSUSE" />
 
-Hey, I'm **yyrasta**.
+<br/>
 
-I'm exploring the world of programming and Linux, mainly through **Python, shell, and hands-on experimentation**. I enjoy figuring out how things work, learning through small projects, and making my computer environment feel like my own.
+### &nbsp; THE TOOLKIT
 
-I'm still learning, and that's the point. This GitHub is where I keep my experiments, projects, notes, and things I discover along the way.
+<p>
+  <img src="https://skillicons.dev/icons?i=python,linux,vscode,pycharm&theme=dark" alt="Python, Linux, VS Code and PyCharm" />
+</p>
 
-## 02 — My toolkit
+<p>
+  <img src="https://img.shields.io/badge/SHELL-171624?style=for-the-badge&logo=gnubash&logoColor=B6AAFF" alt="Shell" />
+  <img src="https://img.shields.io/badge/FEDORA-171624?style=for-the-badge&logo=fedora&logoColor=B6AAFF" alt="Fedora" />
+  <img src="https://img.shields.io/badge/OPENSUSE-171624?style=for-the-badge&logo=opensuse&logoColor=9FE3B9" alt="openSUSE" />
+</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Languages & scripting</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Python-28243A?style=flat-square&logo=python&logoColor=B6AAFF" alt="Python">
-        <img src="https://img.shields.io/badge/Shell-28243A?style=flat-square&logo=gnubash&logoColor=B6AAFF" alt="Shell">
-      </p>
-      <sub>Writing Python code, working with the shell, and learning through practice.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Editors & tools</h3>
-      <p>
-        <img src="https://img.shields.io/badge/VS%20Code-28243A?style=flat-square&logo=visualstudiocode&logoColor=B6AAFF" alt="Visual Studio Code">
-        <img src="https://img.shields.io/badge/PyCharm-28243A?style=flat-square&logo=pycharm&logoColor=B6AAFF" alt="PyCharm">
-      </p>
-      <sub>My everyday editors for writing, exploring, and working on code.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Operating systems</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Fedora-28243A?style=flat-square&logo=fedora&logoColor=B6AAFF" alt="Fedora">
-        <img src="https://img.shields.io/badge/openSUSE-28243A?style=flat-square&logo=opensuse&logoColor=B6AAFF" alt="openSUSE">
-        <img src="https://img.shields.io/badge/Linux-28243A?style=flat-square&logo=linux&logoColor=B6AAFF" alt="Linux">
-      </p>
-      <sub>Exploring Linux across Fedora and openSUSE.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Things I enjoy exploring</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Linux%20customization-28243A?style=flat-square&logo=linux&logoColor=B6AAFF" alt="Linux customization">
-        <img src="https://img.shields.io/badge/Automation-28243A?style=flat-square&logo=gnubash&logoColor=B6AAFF" alt="Automation">
-        <img src="https://img.shields.io/badge/Python%20projects-28243A?style=flat-square&logo=python&logoColor=B6AAFF" alt="Python projects">
-      </p>
-      <sub>Small scripts, useful workflows, and understanding the tools I use.</sub>
-    </td>
-  </tr>
-</table>
+<img src="https://raw.githubusercontent.com/yyrasta/yyrasta/main/assets/signal-divider.svg" width="100%" alt="" />
 
-## 03 — The environment
+### &nbsp; GITHUB TRANSMISSIONS
 
-A small look at my day-to-day setup:
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yyrasta&show_icons=true&hide_border=true&bg_color=0D0F17&title_color=B6AAFF&text_color=C7C2D8&icon_color=9FE3B9&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://streak-stats.demolab.com?user=yyrasta&theme=transparent&hide_border=true&background=0D0F17&ring=B6AAFF&fire=9FE3B9&currStreakLabel=B6AAFF&sideLabels=C7C2D8&dates=88829D" alt="GitHub contribution streak" />
+</p>
 
-```text
-  USER       yyrasta
-  SYSTEM     Linux
-  DISTROS    Fedora / openSUSE
-  LANGUAGE   Python / Shell
-  EDITORS    VS Code / PyCharm
-```
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=yyrasta&bg_color=0D0F17&color=C7C2D8&line=B6AAFF&point=9FE3B9&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
 
-## 04 — What you'll find here
+<img src="https://raw.githubusercontent.com/yyrasta/yyrasta/main/assets/signal-divider.svg" width="100%" alt="" />
 
-- **Experiments** — small things I build while learning.
-- **Python** — scripts, practice, and project ideas.
-- **Shell & Linux** — command-line experiments and system-related notes.
-- **Projects** — practical attempts to turn ideas into working software.
+### &nbsp; A NOTE TO SELF
 
-## 05 — My learning philosophy
+<p><i>Explore first. Experiment often. Understand deeply. Build patiently.</i></p>
 
-```text
-  explore  →  experiment  →  understand  →  build  →  repeat
-```
+<img src="https://raw.githubusercontent.com/yyrasta/yyrasta/main/assets/profile-footer.svg" width="100%" alt="Keep exploring. Keep building." />
 
-I don't believe in pretending to know everything. I'd rather stay curious, ask better questions, and improve one project at a time.
-
-## 06 — GitHub activity
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=yyrasta&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B6AAFF&text_color=C4BFD7&icon_color=B6AAFF&rank_icon=github" alt="GitHub stats">
-  <img width="49%" src="https://streak-stats.demolab.com?user=yyrasta&theme=transparent&hide_border=true&background=0D1117&ring=B6AAFF&fire=B6AAFF&currStreakLabel=B6AAFF&sideLabels=C4BFD7&dates=8F89A5" alt="GitHub streak">
-  <br>
-  <img width="65%" src="https://github-readme-activity-graph.vercel.app/graph?username=yyrasta&bg_color=0D1117&color=C4BFD7&line=B6AAFF&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph">
-</div>
-
----
-
-<div align="center">
-  <p><b>Stay curious. Keep tinkering.</b></p>
-  <sub>Built with patience, a terminal, and too many open tabs.</sub>
-  <br><br>
-  <a href="https://github.com/yyrasta">github.com/yyrasta</a>
 </div>
