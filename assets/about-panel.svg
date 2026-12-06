@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" role="img" aria-labelledby="title desc">
+<title id="title">About yyrasta</title><desc id="desc">A minimal editorial profile card about learning Python, shell and Linux.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11111c"/><stop offset="1" stop-color="#151c20"/></linearGradient><linearGradient id="rail" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b6aaff"/><stop offset="1" stop-color="#72d8ad"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="222" rx="18" fill="url(#bg)" stroke="#a99bff" stroke-opacity=".23"/>
+<rect x="27" y="28" width="3" height="168" rx="1.5" fill="url(#rail)"/>
+<text x="58" y="53" fill="#b6aaff" font-family="monospace" font-size="12" letter-spacing="3">01  /  THE PERSON BEHIND THE PROMPT</text>
+<text x="58" y="100" fill="#f4f1ff" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="30">Curiosity is the whole point.</text>
+<text x="58" y="137" fill="#c8c4d7" font-family="Arial, Helvetica, sans-serif" font-size="17">I explore programming through Python and shell, and spend time learning</text>
+<text x="58" y="163" fill="#c8c4d7" font-family="Arial, Helvetica, sans-serif" font-size="17">the Linux systems I use. This profile is a home for experiments, small</text>
+<text x="58" y="189" fill="#c8c4d7" font-family="Arial, Helvetica, sans-serif" font-size="17">projects, useful scripts and everything I learn along the way.</text>
+<g transform="translate(900 55)"><rect width="240" height="118" rx="12" fill="#090b12" stroke="#b6aaff" stroke-opacity=".24"/><text x="19" y="29" fill="#8e87a6" font-family="monospace" font-size="10" letter-spacing="2">CURRENT MODE</text><text x="19" y="60" fill="#a6e3a1" font-family="monospace" font-size="17">[ learning ]</text><path d="M19 78H218" stroke="#b6aaff" stroke-opacity=".18"/><text x="19" y="99" fill="#c7c1dc" font-family="monospace" font-size="11">test · break · understand</text></g>
+</svg>
