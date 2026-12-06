@@ -1,39 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">yyrasta — developer profile</title>
-  <desc id="desc">A dark, minimal gradient banner with a subtle grid and lavender accent glow.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">yyrasta — Python, shell and Linux</title>
+  <desc id="desc">A midnight terminal-inspired banner with muted lavender details.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#101018"/>
-      <stop offset="0.58" stop-color="#171624"/>
-      <stop offset="1" stop-color="#0d111b"/>
+      <stop offset="0" stop-color="#0b0d14"/>
+      <stop offset=".55" stop-color="#151321"/>
+      <stop offset="1" stop-color="#101722"/>
     </linearGradient>
-    <radialGradient id="glow" cx="82%" cy="35%" r="65%">
-      <stop offset="0" stop-color="#9b8cff" stop-opacity=".30"/>
-      <stop offset=".55" stop-color="#6f63bf" stop-opacity=".09"/>
-      <stop offset="1" stop-color="#6f63bf" stop-opacity="0"/>
+    <radialGradient id="glow" cx="78%" cy="42%" r="64%">
+      <stop offset="0" stop-color="#9b8cff" stop-opacity=".22"/>
+      <stop offset=".58" stop-color="#7264c8" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#7264c8" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#c8c2ef" stroke-opacity=".055"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#a99bff" stop-opacity="0"/>
-      <stop offset=".48" stop-color="#b6aaff" stop-opacity=".9"/>
+      <stop offset=".5" stop-color="#b8adff"/>
       <stop offset="1" stop-color="#a99bff" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
-      <path d="M42 0H0V42" fill="none" stroke="#c8c2ef" stroke-opacity=".055" stroke-width="1"/>
-    </pattern>
   </defs>
-  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="22" fill="url(#glow)"/>
-  <rect width="1200" height="320" rx="22" fill="url(#grid)"/>
-  <circle cx="1000" cy="105" r="118" fill="none" stroke="#a99bff" stroke-opacity=".13"/>
-  <circle cx="1000" cy="105" r="82" fill="none" stroke="#a99bff" stroke-opacity=".16"/>
-  <circle cx="1000" cy="105" r="46" fill="none" stroke="#a99bff" stroke-opacity=".2"/>
-  <path d="M0 253H1200" stroke="url(#line)" stroke-width="1"/>
-  <path d="M760 0V320M802 0V320" stroke="#c8c2ef" stroke-opacity=".045"/>
-  <text x="76" y="78" fill="#b6aaff" font-family="monospace" font-size="13" letter-spacing="4">DEVELOPER PROFILE / 001</text>
-  <text x="72" y="178" fill="#f4f1ff" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="1">YYRASTA</text>
-  <text x="78" y="222" fill="#c4bfd7" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="2">BUILD WITH CURIOSITY. LEARN WITH INTENT.</text>
-  <text x="78" y="278" fill="#8f89a5" font-family="monospace" font-size="12" letter-spacing="2">JAVA  /  BACKEND  /  LINUX</text>
-  <circle cx="1117" cy="256" r="4" fill="#b6aaff"/>
-  <circle cx="1138" cy="256" r="4" fill="#b6aaff" fill-opacity=".55"/>
-  <circle cx="1159" cy="256" r="4" fill="#b6aaff" fill-opacity=".25"/>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#glow)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <circle cx="1035" cy="118" r="145" fill="none" stroke="#b6aaff" stroke-opacity=".10"/>
+  <circle cx="1035" cy="118" r="105" fill="none" stroke="#b6aaff" stroke-opacity=".13"/>
+  <circle cx="1035" cy="118" r="65" fill="none" stroke="#b6aaff" stroke-opacity=".17"/>
+  <path d="M0 292H1200" stroke="url(#accent)" stroke-width="1"/>
+  <text x="76" y="72" fill="#b6aaff" font-family="monospace" font-size="13" letter-spacing="4">~/PROFILE  ·  YYRASTA</text>
+  <text x="72" y="166" fill="#f4f1ff" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="700" letter-spacing="1">yyrasta</text>
+  <text x="78" y="211" fill="#c4bfd7" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="1.5">PYTHON · SHELL · LINUX</text>
+  <text x="78" y="258" fill="#918aa8" font-family="monospace" font-size="13" letter-spacing="1.2">curious about systems, scripts &amp; the way things work.</text>
+  <rect x="742" y="62" width="385" height="218" rx="13" fill="#0a0c12" fill-opacity=".78" stroke="#b6aaff" stroke-opacity=".24"/>
+  <path d="M742 101H1127" stroke="#b6aaff" stroke-opacity=".16"/>
+  <circle cx="768" cy="82" r="5" fill="#f38ba8" fill-opacity=".85"/>
+  <circle cx="788" cy="82" r="5" fill="#f9e2af" fill-opacity=".85"/>
+  <circle cx="808" cy="82" r="5" fill="#a6e3a1" fill-opacity=".85"/>
+  <text x="830" y="86" fill="#88839b" font-family="monospace" font-size="11">terminal</text>
+  <text x="772" y="137" fill="#a6e3a1" font-family="monospace" font-size="14">yyrasta@linux</text>
+  <text x="772" y="163" fill="#b6aaff" font-family="monospace" font-size="13">~ $</text>
+  <text x="804" y="163" fill="#f4f1ff" font-family="monospace" font-size="13">python</text>
+  <text x="772" y="194" fill="#b6aaff" font-family="monospace" font-size="13">~ $</text>
+  <text x="804" y="194" fill="#f4f1ff" font-family="monospace" font-size="13">echo "keep exploring"</text>
+  <text x="772" y="225" fill="#a6e3a1" font-family="monospace" font-size="13">keep exploring</text>
+  <text x="772" y="256" fill="#77718b" font-family="monospace" font-size="11">fedora  /  openSUSE</text>
+  <circle cx="1158" cy="312" r="4" fill="#b6aaff"/>
+  <circle cx="1177" cy="312" r="4" fill="#b6aaff" fill-opacity=".48"/>
 </svg>
